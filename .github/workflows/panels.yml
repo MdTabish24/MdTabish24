@@ -11,7 +11,7 @@ permissions:
 concurrency: panels
 jobs:
   build:
-    if: github.event_name != 'issues' || github.event.issue.title == 'market: buy' || github.event.issue.title == 'market: sell'
+    if: "github.event_name != 'issues' || github.event.issue.title == 'market: buy' || github.event.issue.title == 'market: sell'"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
