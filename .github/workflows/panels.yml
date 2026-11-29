@@ -33,4 +33,5 @@ jobs:
           N: ${{ github.event.issue.number }}
           SIDE: ${{ steps.vote.outputs.side }}
           DAY: ${{ steps.vote.outputs.day }}
-        run: gh issue close "$N" -R "$GITHUB_REPOSITORY" -c "Recorded: $SIDE for $DAY. It settles after that day is over. https://github.com/MdTabish24"
+        run: |
+          gh issue close "$N" -R "$GITHUB_REPOSITORY" -c "Recorded: $SIDE for $DAY. It settles after that day is over. https://github.com/MdTabish24"
